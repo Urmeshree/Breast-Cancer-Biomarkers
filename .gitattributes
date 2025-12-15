@@ -1,0 +1,20 @@
+# Git attributes for line endings
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Data files
+*.csv text eol=lf
+*.json text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pptx binary
+*.xlsx binary

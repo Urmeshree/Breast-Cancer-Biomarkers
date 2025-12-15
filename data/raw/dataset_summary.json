@@ -1,0 +1,8 @@
+{
+  "dataset": "TCGA-BRCA",
+  "date_downloaded": "2025-12-14",
+  "n_samples": 120,
+  "n_tumor": 100,
+  "n_normal": 20,
+  "n_genes": 5000
+}
